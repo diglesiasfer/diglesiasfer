@@ -20,6 +20,12 @@ A Spanish voice assistant for Windows, built on top of [OpenJarvis](https://gith
 
 Python · Node.js · MCP · ElevenLabs · Ollama · 17 automated tests
 
+### [Gym management app](https://github.com/diglesiasfer/gym-tfg)
+
+Final project (TFG) of my Grado Superior in cross-platform application development (DAM), made with a classmate. A Flutter app and a Spring Boot server for clients, trainers, reception and the owner of a gym, with live chat, workout tracking and AI features.
+
+Flutter · Java 21 · Spring Boot · Spring Security · WebSocket · MariaDB · 15 automated tests
+
 ## What I work with
 
 | | |
