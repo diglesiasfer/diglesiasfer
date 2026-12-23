@@ -2,7 +2,7 @@
 
 Junior full-stack developer from Madrid, looking for a remote role. I trained in cross-platform application development (DAM) and have worked remotely on web and cross-platform apps.
 
-## Featured project
+## Featured projects
 
 ### [Control de Stock](https://github.com/diglesiasfer/control-stock-demo)
 
@@ -14,6 +14,12 @@ An inventory and installation tracker for telecom crews. It follows every device
 
 JavaScript · Firebase · Firestore security rules · PWA · 138 automated checks
 
+### [Jarvis](https://github.com/diglesiasfer/jarvis-voz)
+
+A Spanish voice assistant for Windows, built on top of [OpenJarvis](https://github.com/open-jarvis/OpenJarvis). It wakes up to "Hey Jarvis", answers with an ElevenLabs voice and connects to WhatsApp, Gmail, Calendar and Spotify. The model can only draft messages: nothing is sent without a spoken yes.
+
+Python · Node.js · MCP · ElevenLabs · Ollama · 17 automated tests
+
 ## What I work with
 
 | | |
@@ -22,10 +28,6 @@ JavaScript · Firebase · Firestore security rules · PWA · 138 automated check
 | **Front end and mobile** | React, Angular, Flutter, HTML, CSS |
 | **Back end and data** | Spring Boot, Node.js, REST APIs, PostgreSQL, MySQL, MongoDB, Firebase |
 | **Tools** | Git, Docker, Maven, Scrum |
-
-## Also building
-
-**Jarvis**, a Spanish voice assistant for Windows on top of OpenJarvis, extended with Python and Node.js: wake word, WhatsApp, email, calendar and Spotify. The code is not public yet.
 
 ## Contact
 
